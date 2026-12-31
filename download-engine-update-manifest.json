@@ -1,0 +1,10 @@
+{
+  "Version": "0.18.0",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.18.0/WIRIPER-Download-Engine-0.18.0-update-win-x64.zip",
+  "PackageSha256": "ff59528bf8b9c94312f4a2f916065fb6679a9d33e6c2617f21ca17b0c29ea1fc",
+  "PackageSize": 106901413,
+  "Notes": "WIRIPER Download Engine 0.18.0 - first signed-feed release. Background service, Manager and Launcher Downloads section. Unsigned installer (SmartScreen may warn).",
+  "MinVersion": "0.17.0",
+  "PublishedAtUtc": "2026-12-31T19:21:29.252037+00:00",
+  "Signature": "MkFkJtEoAoNCFEij8a0fUa3TJEolaTNe9Weg9UPDPgb3VEXC6rXbYBS\u002BoBTNDm1V\u002B4h3Yru\u002BQqsJk6AFFxPMTA=="
+}
