@@ -1,10 +1,10 @@
 {
-  "Version": "0.19.0",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.0/WIRIPER-Download-Engine-0.19.0-update-win-x64.zip",
-  "PackageSha256": "593d77826c637fc2a4f41a42815fb6b1e1f08aad71950be43ec3c3b4d0b70d64",
-  "PackageSize": 99894849,
-  "Notes": "WIRIPER Download Engine 0.19.0 - AI-critique hardening: anti-rollback signed-manifest replay rejection, adversarial redaction (UNC/Persian username/token path/URL credentials/escaped JSON canary), single-instance ack timeout, window on-screen clamp, held proposals never auto-start after restart, idempotent task request IDs. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.19.2",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.2/WIRIPER-Download-Engine-0.19.2-update-win-x64.zip",
+  "PackageSha256": "51d2c78283655f480504e658c5a9e71bcc6975769df496d5ba47ba8e6c8b2311",
+  "PackageSize": 99474044,
+  "Notes": "WIRIPER Download Manager 0.19.2 - renamed app, NSIS installer exactly like the Launcher, launcher-proven boot pattern (Avalonia 11.2.3, launcher icon, no custom manifest), first-window watchdog with software-render relaunch, fallback window, RequestId idempotency end to end. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.17.0",
-  "PublishedAtUtc": "2027-01-01T17:38:25.574267+00:00",
-  "Signature": "O6LmGZWQp8WurvSe2kRksJElbaTP\u002BmkUYS/LQpjQAgO/mSVAGHzTIc4jjqom1721pcDiEQpaV0oyswl83gZBWw=="
+  "PublishedAtUtc": "2027-01-01T18:54:20.168274+00:00",
+  "Signature": "kcTAuN2nb6PtsunhoR0LTaWfOfbXeu47TAjjpP3/vIK7Tjs9H1Z0u\u002B0Qsr8LqYeG1cmYJTTCubxwuaTY4\u002BcQEg=="
 }
