@@ -1,10 +1,10 @@
 {
-  "Version": "0.19.6",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.6/WIRIPER-Download-Engine-0.19.6-update-win-x64.zip",
-  "PackageSha256": "17862397c985235ee489caeb6d56eaaec67e1cef877abad7dd7768f70b7d92e7",
-  "PackageSize": 60263639,
-  "Notes": "WIRIPER Download Manager 0.19.6 - dedup update package (identical manager/launcher bytes stored once, materialized and hash-verified on extract; no file removed, package gate zero missing). Updating from 0.19.5 or older: install the full NSIS Setup once (older updaters cannot materialize dedup entries). NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.19.7",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.7/WIRIPER-Download-Engine-0.19.7-update-win-x64.zip",
+  "PackageSha256": "5ff869455ffa298bd1ab9cd405f8e563d196ac8fa00a4a618fe6222f00c6809b",
+  "PackageSize": 60263610,
+  "Notes": "WIRIPER Download Manager 0.19.7 - Start Engine cold-start budget 20s with retry probes (Manager \u002B Tray), tray PauseAll and restart recovery verified. Dedup update package, package gate zero missing. NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.19.6",
-  "PublishedAtUtc": "2027-01-01T22:03:50.901104+00:00",
-  "Signature": "q4FM\u002BGEqnfs7G8ffD4jQg7rQqrVsX026wHKvADhLDmSCI3GjK/lAy19mtdO22FjHXKln7EKnO6gWQtJCrcyyBw=="
+  "PublishedAtUtc": "2027-01-01T22:54:03.101692+00:00",
+  "Signature": "xQBqfhSXrPfGX0kZbojHLNdttCI4g/e2oO6W0k5vUO/sdiwLw4gDGeBwPKndfAJxpCIJWuaOrAX0mN\u002BTNjb3Hg=="
 }
