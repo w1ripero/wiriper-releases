@@ -1,10 +1,10 @@
 {
-  "Version": "0.19.2",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.2/WIRIPER-Download-Engine-0.19.2-update-win-x64.zip",
-  "PackageSha256": "51d2c78283655f480504e658c5a9e71bcc6975769df496d5ba47ba8e6c8b2311",
-  "PackageSize": 99474044,
-  "Notes": "WIRIPER Download Manager 0.19.2 - renamed app, NSIS installer exactly like the Launcher, launcher-proven boot pattern (Avalonia 11.2.3, launcher icon, no custom manifest), first-window watchdog with software-render relaunch, fallback window, RequestId idempotency end to end. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.19.3",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.3/WIRIPER-Download-Engine-0.19.3-update-win-x64.zip",
+  "PackageSha256": "f128e7a98adfcb9c6e9a6f583883df500d85a3bf8035fa973980ffc25a46ee9b",
+  "PackageSize": 99894044,
+  "Notes": "WIRIPER Download Manager 0.19.3 - fixes AppBuilder Setup was already called: software-render recovery now relaunches a fresh process and exits, never re-Setup in-process. NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.17.0",
-  "PublishedAtUtc": "2027-01-01T18:54:20.168274+00:00",
-  "Signature": "kcTAuN2nb6PtsunhoR0LTaWfOfbXeu47TAjjpP3/vIK7Tjs9H1Z0u\u002B0Qsr8LqYeG1cmYJTTCubxwuaTY4\u002BcQEg=="
+  "PublishedAtUtc": "2027-01-01T19:35:04.04441+00:00",
+  "Signature": "vMXcDAOzjW9k\u002B/MVqU7cRgDVWyj90myg2SakRODI4peaqbwSqOXh54dgRmslLYw2EXIlH3PuT\u002BNLiAc0rqEgJg=="
 }
