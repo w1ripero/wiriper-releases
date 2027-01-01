@@ -1,10 +1,10 @@
 {
-  "Version": "0.18.6",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.18.6/WIRIPER-Download-Engine-0.18.6-update-win-x64.zip",
-  "PackageSha256": "c0755393d29e49a62860908ffdefb543f19f6d6213734bdd4b390035f0c183b4",
-  "PackageSize": 99829671,
-  "Notes": "WIRIPER Download Engine 0.18.6 - Ecosystem integration: wiriper-dl CLI (add/list/pause/resume/cancel/status/queues/history, --json, held proposals need --confirm-held), wiriper-download:// deep links that only propose held downloads, read-only ecosystem.status API for Doctor/Launcher over the named pipe. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.18.8",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.18.8/WIRIPER-Download-Engine-0.18.8-update-win-x64.zip",
+  "PackageSha256": "60b92388388bcc9e074f13b5bcc8b14b9f371b84b895dc6d05886034c0c48d10",
+  "PackageSize": 99883035,
+  "Notes": "WIRIPER Download Engine 0.18.8 - Hardening after 0.18.7 urgent fix: startup diagnostics in Settings (measured window/first-frame times, manager-startup.log viewer with refresh/copy/open-folder, reachable while offline), button-audit leftovers, bounded connects kept. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.17.0",
-  "PublishedAtUtc": "2027-01-01T13:19:06.383939+00:00",
-  "Signature": "hp9h196eez4N2HrLEfKNfy1KvLdvnHZmbXdNe\u002Bw8DmjL9YW3Ac5xV0OE9XvbN\u002B2LesHaMD8ig\u002BJxhDiLauS0jA=="
+  "PublishedAtUtc": "2027-01-01T16:25:36.080081+00:00",
+  "Signature": "o89hfZxaoz6QWaTZUDBNOUzPbtwwhjAKzxG\u002BZE6tCiHo8rLU20MY4dpHo5uk\u002BhLAYfzEK2DRTrh7RMtPDn1JyQ=="
 }
