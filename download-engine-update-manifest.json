@@ -1,10 +1,10 @@
 {
-  "Version": "0.18.8",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.18.8/WIRIPER-Download-Engine-0.18.8-update-win-x64.zip",
-  "PackageSha256": "60b92388388bcc9e074f13b5bcc8b14b9f371b84b895dc6d05886034c0c48d10",
-  "PackageSize": 99883035,
-  "Notes": "WIRIPER Download Engine 0.18.8 - Hardening after 0.18.7 urgent fix: startup diagnostics in Settings (measured window/first-frame times, manager-startup.log viewer with refresh/copy/open-folder, reachable while offline), button-audit leftovers, bounded connects kept. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.18.9",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.18.9/WIRIPER-Download-Engine-0.18.9-update-win-x64.zip",
+  "PackageSha256": "893d71e19fdb1aeeda352425e31c1de05b4640e470bf1db96fc5b799db75f21c",
+  "PackageSize": 99887204,
+  "Notes": "WIRIPER Download Engine 0.18.9 - Hardening audit: one-click redacted support bundle in Settings (profile paths, username and URL tokens stripped), startup log rotation at 512 KB with bounded tail reads, Parsi diagnostics strings. Startup fix from 0.18.7/0.18.8 kept. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.17.0",
-  "PublishedAtUtc": "2027-01-01T16:25:36.080081+00:00",
-  "Signature": "o89hfZxaoz6QWaTZUDBNOUzPbtwwhjAKzxG\u002BZE6tCiHo8rLU20MY4dpHo5uk\u002BhLAYfzEK2DRTrh7RMtPDn1JyQ=="
+  "PublishedAtUtc": "2027-01-01T17:01:44.222552+00:00",
+  "Signature": "dQHfDnEVZzS22pkyZgbUz52YSUnUmKLmj67aBPePTsMqECJzZlH0pjsOhrV9AoBeDuWzj3LuIT7yk6W/noDhbw=="
 }
