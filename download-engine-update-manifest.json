@@ -1,10 +1,10 @@
 {
-  "Version": "0.18.5",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.18.5/WIRIPER-Download-Engine-0.18.5-update-win-x64.zip",
-  "PackageSha256": "0f29982aee390cb4982631e2f840bc4d5a037c2ff693eae01c14e491ab3d9bdf",
-  "PackageSize": 99922922,
-  "Notes": "WIRIPER Download Engine 0.18.5 - Parsi language: full Manager UI in Parsi with RTL layout and bundled Vazirmatn font (SIL OFL), English remains default, live switch in Settings without restart, tray menu follows the language, fa-IR dates. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.18.6",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.18.6/WIRIPER-Download-Engine-0.18.6-update-win-x64.zip",
+  "PackageSha256": "c0755393d29e49a62860908ffdefb543f19f6d6213734bdd4b390035f0c183b4",
+  "PackageSize": 99829671,
+  "Notes": "WIRIPER Download Engine 0.18.6 - Ecosystem integration: wiriper-dl CLI (add/list/pause/resume/cancel/status/queues/history, --json, held proposals need --confirm-held), wiriper-download:// deep links that only propose held downloads, read-only ecosystem.status API for Doctor/Launcher over the named pipe. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.17.0",
-  "PublishedAtUtc": "2027-01-01T12:41:54.223687+00:00",
-  "Signature": "s77w5R7DhbayOq5SePk1TJeupX5jRo3aGZBOvBIm5EH/YDhXmuiGGUgZd1dFZltV8Q0MovvA\u002BrgSO5Mp4wVKfg=="
+  "PublishedAtUtc": "2027-01-01T13:19:06.383939+00:00",
+  "Signature": "hp9h196eez4N2HrLEfKNfy1KvLdvnHZmbXdNe\u002Bw8DmjL9YW3Ac5xV0OE9XvbN\u002B2LesHaMD8ig\u002BJxhDiLauS0jA=="
 }
