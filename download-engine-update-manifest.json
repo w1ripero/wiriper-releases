@@ -1,10 +1,10 @@
 {
-  "Version": "0.19.3",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.3/WIRIPER-Download-Engine-0.19.3-update-win-x64.zip",
-  "PackageSha256": "f128e7a98adfcb9c6e9a6f583883df500d85a3bf8035fa973980ffc25a46ee9b",
-  "PackageSize": 99894044,
-  "Notes": "WIRIPER Download Manager 0.19.3 - fixes AppBuilder Setup was already called: software-render recovery now relaunches a fresh process and exits, never re-Setup in-process. NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.19.4",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.4/WIRIPER-Download-Engine-0.19.4-update-win-x64.zip",
+  "PackageSha256": "419ff5a021d70c6dadb26e3095011343b126f584fe42e3b30731ace075ec49c3",
+  "PackageSize": 99893237,
+  "Notes": "WIRIPER Download Manager 0.19.4 - fixes empty FileNotFoundException and graphics hang: restored mscorrc/clretwrc and Avalonia.Dialogs, software rendering default (--gpu opt-in), startup self-check, full error dialog. NSIS installer like Launcher. Unsigned.",
   "MinVersion": "0.17.0",
-  "PublishedAtUtc": "2027-01-01T19:35:04.04441+00:00",
-  "Signature": "vMXcDAOzjW9k\u002B/MVqU7cRgDVWyj90myg2SakRODI4peaqbwSqOXh54dgRmslLYw2EXIlH3PuT\u002BNLiAc0rqEgJg=="
+  "PublishedAtUtc": "2027-01-01T20:21:37.137945+00:00",
+  "Signature": "OeLouDesCdZqjaDClVpvyUG95uFT6kEcuwpXd0vB4zIHdmOry9wXm3/kLDVNnMAdku\u002BkOSzjqs7BBNQZTzO6ZQ=="
 }
