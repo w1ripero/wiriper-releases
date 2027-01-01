@@ -1,10 +1,10 @@
 {
-  "Version": "0.19.5",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.5/WIRIPER-Download-Engine-0.19.5-update-win-x64.zip",
-  "PackageSha256": "f72d9612406f3c0e4bf4e1964ad513922e802dce30967e11c443a01ab85c753d",
-  "PackageSize": 103454323,
-  "Notes": "WIRIPER Download Manager 0.19.5 - fixes FileNotFoundException Avalonia.Vulkan on PC: every deps.json assembly/native restored (no package slimming), package gate fails the build if any deps.json file is missing from portable/update/NSIS payload. NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
-  "MinVersion": "0.17.0",
-  "PublishedAtUtc": "2027-01-01T21:12:41.949384+00:00",
-  "Signature": "1fKwzBm88at90BUZCUbzbti12YS6iqEEwG0CPtDI9XP4K\u002BanTivOljCNCT5IzfILgKkxBn01s/6naXwl1fxByw=="
+  "Version": "0.19.6",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.6/WIRIPER-Download-Engine-0.19.6-update-win-x64.zip",
+  "PackageSha256": "17862397c985235ee489caeb6d56eaaec67e1cef877abad7dd7768f70b7d92e7",
+  "PackageSize": 60263639,
+  "Notes": "WIRIPER Download Manager 0.19.6 - dedup update package (identical manager/launcher bytes stored once, materialized and hash-verified on extract; no file removed, package gate zero missing). Updating from 0.19.5 or older: install the full NSIS Setup once (older updaters cannot materialize dedup entries). NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
+  "MinVersion": "0.19.6",
+  "PublishedAtUtc": "2027-01-01T22:03:50.901104+00:00",
+  "Signature": "q4FM\u002BGEqnfs7G8ffD4jQg7rQqrVsX026wHKvADhLDmSCI3GjK/lAy19mtdO22FjHXKln7EKnO6gWQtJCrcyyBw=="
 }
