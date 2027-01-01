@@ -1,10 +1,10 @@
 {
-  "Version": "0.19.4",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.4/WIRIPER-Download-Engine-0.19.4-update-win-x64.zip",
-  "PackageSha256": "419ff5a021d70c6dadb26e3095011343b126f584fe42e3b30731ace075ec49c3",
-  "PackageSize": 99893237,
-  "Notes": "WIRIPER Download Manager 0.19.4 - fixes empty FileNotFoundException and graphics hang: restored mscorrc/clretwrc and Avalonia.Dialogs, software rendering default (--gpu opt-in), startup self-check, full error dialog. NSIS installer like Launcher. Unsigned.",
+  "Version": "0.19.5",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.5/WIRIPER-Download-Engine-0.19.5-update-win-x64.zip",
+  "PackageSha256": "f72d9612406f3c0e4bf4e1964ad513922e802dce30967e11c443a01ab85c753d",
+  "PackageSize": 103454323,
+  "Notes": "WIRIPER Download Manager 0.19.5 - fixes FileNotFoundException Avalonia.Vulkan on PC: every deps.json assembly/native restored (no package slimming), package gate fails the build if any deps.json file is missing from portable/update/NSIS payload. NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.17.0",
-  "PublishedAtUtc": "2027-01-01T20:21:37.137945+00:00",
-  "Signature": "OeLouDesCdZqjaDClVpvyUG95uFT6kEcuwpXd0vB4zIHdmOry9wXm3/kLDVNnMAdku\u002BkOSzjqs7BBNQZTzO6ZQ=="
+  "PublishedAtUtc": "2027-01-01T21:12:41.949384+00:00",
+  "Signature": "1fKwzBm88at90BUZCUbzbti12YS6iqEEwG0CPtDI9XP4K\u002BanTivOljCNCT5IzfILgKkxBn01s/6naXwl1fxByw=="
 }
