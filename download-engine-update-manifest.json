@@ -1,10 +1,10 @@
 {
-  "Version": "0.18.0",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.18.0/WIRIPER-Download-Engine-0.18.0-update-win-x64.zip",
-  "PackageSha256": "ff59528bf8b9c94312f4a2f916065fb6679a9d33e6c2617f21ca17b0c29ea1fc",
-  "PackageSize": 106901413,
-  "Notes": "WIRIPER Download Engine 0.18.0 - first signed-feed release. Background service, Manager and Launcher Downloads section. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.18.1",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.18.1/WIRIPER-Download-Engine-0.18.1-update-win-x64.zip",
+  "PackageSha256": "a2b618f8c82954e1c89663afec6e6512923e80265b81336d1349d03f07d8649b",
+  "PackageSize": 99805567,
+  "Notes": "WIRIPER Download Engine 0.18.1 - Windows tray icon (native Win32, status, pause/resume all, held browser proposals, explicit exit service) and one-click PC Test in Manager Diagnostics (12 measured checks incl. live signed feed and hash-verified download). Slim packages under 100 MB. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.17.0",
-  "PublishedAtUtc": "2026-12-31T19:21:29.252037+00:00",
-  "Signature": "MkFkJtEoAoNCFEij8a0fUa3TJEolaTNe9Weg9UPDPgb3VEXC6rXbYBS\u002BoBTNDm1V\u002B4h3Yru\u002BQqsJk6AFFxPMTA=="
+  "PublishedAtUtc": "2027-01-01T08:05:38.898509+00:00",
+  "Signature": "Ck20sv1iaCrb2nR9YSo4Un9H4a4uvvmJXt0Hv76uoIAZ2j5seNGVuBFAymaDcUAgNDC\u002B0y0mSMhXYAqBtp2etw=="
 }
