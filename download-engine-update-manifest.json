@@ -1,10 +1,10 @@
 {
-  "Version": "0.18.3",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.18.3/WIRIPER-Download-Engine-0.18.3-update-win-x64.zip",
-  "PackageSha256": "b590e13b620cdad89f836c6aa0eb70ef4d694480afeb12d9b6f671d5a199c747",
-  "PackageSize": 99587108,
-  "Notes": "WIRIPER Download Engine 0.18.3 - Accessibility, extension experience, signing readiness: full keyboard navigation (Ctrl\u002B1..9, Ctrl\u002B/, amber focus), larger text 100/125/150 percent, reduced motion (Auto follows Windows), per-browser extension install guide with copyable steps and no fake store links, honest unsigned signing status with dry-run signing script. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.18.4",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.18.4/WIRIPER-Download-Engine-0.18.4-update-win-x64.zip",
+  "PackageSha256": "baa87efc82c27fac4fe839d24527ed8347d1cea48f09fa0751fc1fb00ff0d314",
+  "PackageSize": 99616674,
+  "Notes": "WIRIPER Download Engine 0.18.4 - Intelligent bandwidth and gaming awareness: Work/Gaming/Night/Unlimited profiles with custom schedule windows applied live, opt-in gaming mode (fullscreen foreground detection, speed cap or pause-heavy, manual override always wins), learned per-host connection caps from recorded host history with evidence (429 respected, resettable), Data Saver schedule plus metered-connection awareness. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.17.0",
-  "PublishedAtUtc": "2027-01-01T10:34:34.09314+00:00",
-  "Signature": "9lQo\u002BcvGXA1u7Mrw3ftUWAookDz0b2\u002BWY6xSbDOcJR7eWAgOajUEANSJrMSz4YyagZdqwuml5meJaOl\u002B9dTC5Q=="
+  "PublishedAtUtc": "2027-01-01T11:36:49.875466+00:00",
+  "Signature": "3J\u002BDZDDbGAzSSxBPSgIhjIrz9uqJtUKWjLkpYTdCedMbmeAp0ffcL9lOxbsmK2HPoC9czsXbaGNaF0pO3nJXyQ=="
 }
