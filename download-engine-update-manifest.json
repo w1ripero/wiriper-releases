@@ -1,10 +1,10 @@
 {
-  "Version": "0.19.9",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.19.9/WIRIPER-Download-Engine-0.19.9-update-win-x64.zip",
-  "PackageSha256": "8c0d4acee855b264c8ed270095303d0c1c22a3630642a0d7305b162b553b733b",
-  "PackageSize": 60263586,
-  "Notes": "WIRIPER Download Manager 0.19.9 - First open after install: installer probes running Manager/service before copying (no mixed old/new tree on upgrade), opens Manager after install. Dedup update package, package gate zero missing. NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.20.0",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.20.0/WIRIPER-Download-Engine-0.20.0-update-win-x64.zip",
+  "PackageSha256": "5fbfbc771b35ae904270519fbb84ea857701587beedd5a0da3cdb37fc47e5c37",
+  "PackageSize": 60263675,
+  "Notes": "WIRIPER Download Manager 0.20.0 - Update health check now requires the new engine version (old service no longer passes), rollback restores on failure. Live feed hash verified. Dedup update package, package gate zero missing. NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.19.6",
-  "PublishedAtUtc": "2027-01-02T01:02:32.628283+00:00",
-  "Signature": "042KdfYPefwPNTXxVOhV2YAbCneHjzzgf\u002BXLamVq8Owbf76XttebC8DStAJrJjXHnOrjSOkVvJQY5pdBOJLrzA=="
+  "PublishedAtUtc": "2027-01-02T02:11:24.473275+00:00",
+  "Signature": "OBmFSLrMYvHhXusDJjMPvWYQkl5WSRyb9Gu6GR9kBbENqPLctWnLTHp5rOrCzgKRMUxQR6Ehxd9mPLVzr9X4\u002BQ=="
 }
