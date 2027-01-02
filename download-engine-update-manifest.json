@@ -1,10 +1,10 @@
 {
-  "Version": "0.20.1",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.20.1/WIRIPER-Download-Engine-0.20.1-update-win-x64.zip",
-  "PackageSha256": "86094bb5c495bec03f667f5ab928c715507a0226dd00d5ec60d9b893463a613e",
-  "PackageSize": 60265282,
-  "Notes": "WIRIPER Download Manager 0.20.1 - Single-connection resume now verifies prefix SHA-256 before appending (corrupt partial discarded), pause checkpoints prefix, corrupt journal never crashes resume, hash mismatch retry re-fetches, quota-exceeded mapped to DiskFull. Dedup update package, package gate zero missing. NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.20.2",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.20.2/WIRIPER-Download-Engine-0.20.2-update-win-x64.zip",
+  "PackageSha256": "3edf1781762f05e75c1357d194ae82b67478f8557814b8b35724d4c86424cf90",
+  "PackageSize": 60265699,
+  "Notes": "WIRIPER Download Manager 0.20.2 - Scheduler re-enable re-applies start hold and recomputes next fire (missed policy honored), weekly mask validated, gaming action switch PauseHeavy to CapSpeed resumes heavy tasks under cap, stale foreground snapshot cleared, token-bucket wait wakes when cap lifted to unlimited. Dedup update package, package gate zero missing. NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.19.6",
-  "PublishedAtUtc": "2027-01-02T03:18:39.658143+00:00",
-  "Signature": "c\u002BmM8jEDmwEBCRbfCAhHo5Bs3KAq8AjBart4teryDxWkqFwlU\u002B9/lPKy2oFSj1ZOLqO9A4MpErQlOLfZDVIjkQ=="
+  "PublishedAtUtc": "2027-01-02T04:19:11.159371+00:00",
+  "Signature": "d5VyDGcSzCW5RpQuKCcK\u002BQV2eFmyW1x75XzuWU3tJ0p7iHVZTu2zZZun32XZPzimgJi2PeKrHXgrr1A2PnbAAg=="
 }
