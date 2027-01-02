@@ -1,10 +1,10 @@
 {
-  "Version": "0.20.2",
-  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.20.2/WIRIPER-Download-Engine-0.20.2-update-win-x64.zip",
-  "PackageSha256": "3edf1781762f05e75c1357d194ae82b67478f8557814b8b35724d4c86424cf90",
-  "PackageSize": 60265699,
-  "Notes": "WIRIPER Download Manager 0.20.2 - Scheduler re-enable re-applies start hold and recomputes next fire (missed policy honored), weekly mask validated, gaming action switch PauseHeavy to CapSpeed resumes heavy tasks under cap, stale foreground snapshot cleared, token-bucket wait wakes when cap lifted to unlimited. Dedup update package, package gate zero missing. NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
+  "Version": "0.20.3",
+  "PackageUrl": "https://github.com/w1ripero/wiriper-releases/releases/download/download-engine-v0.20.3/WIRIPER-Download-Engine-0.20.3-update-win-x64.zip",
+  "PackageSha256": "c909bef64d2c94fe5d056a4dbfa0eee69411dd7352b0b91af7a2c6a6759912ba",
+  "PackageSize": 60266755,
+  "Notes": "WIRIPER Download Manager 0.20.3 - Held browser/deep-link/CLI proposals can no longer be released by generic resume/restart/bulk or schedule disable/fire; native host forwards extension requestId, shared case-insensitive forbidden-field check, top-level error code/message, validates before autostart; CLI deeplink open works with engine offline, confirm-held requires full task id; deep-link decoded control characters rejected. Dedup update package, package gate zero missing. NSIS installer like Launcher. Unsigned installer (SmartScreen may warn).",
   "MinVersion": "0.19.6",
-  "PublishedAtUtc": "2027-01-02T04:19:11.159371+00:00",
-  "Signature": "d5VyDGcSzCW5RpQuKCcK\u002BQV2eFmyW1x75XzuWU3tJ0p7iHVZTu2zZZun32XZPzimgJi2PeKrHXgrr1A2PnbAAg=="
+  "PublishedAtUtc": "2027-01-02T05:25:54.003415+00:00",
+  "Signature": "o5fQnxh7XjefMW7GY5iVSLX2Kt0VKMAN5GnEF/ny/y3KB5NxDUPjtjnKd5jlm5SdWEVuw6lvUo44yZ\u002BKtQ7wzg=="
 }
